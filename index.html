@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Sleep Affects Diabetes & Weight Gain | Clinical Reference</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-light: #eff6ff;
+            --secondary: #0d9488;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --bg-body: #f8fafc;
+            --card-bg: #ffffff;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-body);
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary);
+        }
+
+        header h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            max-width: 900px;
+            margin: 0 auto;
+            letter-spacing: -0.025em;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 2rem;
+            padding: 0 1rem;
+        }
+
+        @media (max-width: 992px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                order: -1;
+            }
+        }
+
+        main {
+            background: var(--card-bg);
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border);
+        }
+
+        .sidebar {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border);
+            height: fit-content;
+            position: sticky;
+            top: 2rem;
+        }
+
+        .profile-card {
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid var(--secondary);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .profile-card h3 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .profile-card .title {
+            font-size: 0.85rem;
+            color: var(--secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1rem;
+        }
+
+        .profile-card .bio {
+            text-align: justify;
+            font-size: 0.925rem;
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.6rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+            color: var(--text-light);
+        }
+
+        .intro-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary);
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 2rem;
+        }
+
+        .intro-box ul {
+            margin-bottom: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .pearls-box {
+            background-color: #f0fdf4;
+            border-left: 4px solid #16a34a;
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 2rem 0;
+        }
+
+        .pearls-box h2 {
+            color: #14532d;
+            border-bottom: 1px solid #bbf7d0;
+            margin-top: 0;
+        }
+
+        .pearls-box li {
+            color: #166534;
+            font-weight: 500;
+        }
+
+        .hormone-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        .hormone-card {
+            background: #fafafa;
+            border: 1px solid var(--border);
+            padding: 1.25rem;
+            border-radius: 6px;
+        }
+
+        .hormone-card h4 {
+            color: var(--primary);
+            font-size: 1.05rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .badge-up {
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 0.1rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        .badge-down {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 0.1rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+            border-top: 1px solid var(--border);
+            background: #ffffff;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>How Sleep Affects Diabetes & Weight Gain</h1>
+    </header>
+
+    <div class="container">
+        
+        <main>
+            <div class="intro-box">
+                <p>Sleep is one of the most underestimated pillars of health. Poor sleep is strongly linked with clinical modern health burdens:</p>
+                <ul>
+                    <li>• Obesity</li>
+                    <li>• Insulin resistance</li>
+                    <li>• Type 2 diabetes</li>
+                    <li>• Increased appetite</li>
+                    <li>• Fatigue & low physical activity</li>
+                    <li>• Hormonal imbalance</li>
+                </ul>
+                <p style="margin-top: 1rem; margin-bottom: 0; font-style: italic;">Modern lifestyles, excessive screen time, stress, shift duties, and irregular eating habits have created a "sleep deprivation epidemic," contributing significantly to metabolic disease.</p>
+            </div>
+
+            <h2>Why Sleep Matters</h2>
+            <p>A healthy adult usually needs <strong>7–9 hours of quality sleep per night</strong>. Sleep directly regulates key physiologic variables:</p>
+            <ul>
+                <li>Glucose metabolism</li>
+                <li>Appetite hormones</li>
+                <li>Cortisol levels</li>
+                <li>Energy expenditure</li>
+                <li>Mood and motivation</li>
+            </ul>
+            <p>Even a few nights of poor sleep can negatively affect blood sugar control.</p>
+
+            <h2>Sleep & Blood Sugar Control</h2>
+            <h3>Poor Sleep Causes Insulin Resistance</h3>
+            <p>When sleep is reduced, target cells become less responsive to insulin. Consequently, blood glucose rises, forcing the pancreas to work harder to maintain homeostasis.</p>
+            <p><strong>Clinical Studies Show:</strong></p>
+            <ul>
+                <li>Sleeping &lt;6 hours/night increases the overall risk of developing Type 2 Diabetes.</li>
+                <li>Just one week of partial sleep restriction can impair glucose tolerance to levels mimicking prediabetes.</li>
+            </ul>
+
+            <h2>Hormones Affected by Poor Sleep</h2>
+            <div class="hormone-grid">
+                <div class="hormone-card">
+                    <h4>1. Ghrelin <span class="badge-up">↑ Increased</span></h4>
+                    <p>The "Hunger Hormone". Poor sleep increases ghrelin secretion, prompting more persistent hunger, distinct cravings, and a specific drive for sugary or high-calorie foods.</p>
+                </div>
+                <div class="hormone-card">
+                    <h4>2. Leptin <span class="badge-down">↓ Decreased</span></h4>
+                    <p>The "Fullness Hormone". Sleep deprivation lowers circulating leptin levels, leading to delayed satiety, routine overeating, and late-night snacking patterns.</p>
+                </div>
+            </div>
+
+            <h3>Cortisol & Stress</h3>
+            <p>A distinct lack of sleep raises systemic cortisol levels, triggering:</p>
+            <ul>
+                <li>Higher baseline blood sugar</li>
+                <li>Increased visceral/abdominal fat storage</li>
+                <li>Emotional eating, anxiety, and irritability</li>
+            </ul>
+            <p>Chronic cortisol elevation fundamentally promotes central obesity and the progression of metabolic syndrome.</p>
+
+            <h2>Sleep & Weight Gain</h2>
+            <p>Individuals experiencing chronically poor sleep tend to consume more daily calories, exercise less due to diminished energy reserves, consume more processed junk food, and rapidly accumulate visceral fat. Furthermore, sleep deprivation slows basal metabolic rate, reduces daily motivation, and exacerbates baseline fatigue.</p>
+
+            <h2>Night Eating & Circadian Rhythm</h2>
+            <p>Eating late at night disrupts insulin sensitivity, fat metabolism pathways, and the core circadian rhythm. Common harmful habits include:</p>
+            <ul>
+                <li>Midnight snacking</li>
+                <li>Consuming sugary drinks right before bed</li>
+                <li>Heavy dinners close to bedtime</li>
+                <li>Screen exposure and blue light while eating</li>
+            </ul>
+
+            <h2>Obstructive Sleep Apnea (OSA)</h2>
+            <p>OSA is highly prevalent among patients presenting with obesity, diabetes, and hypertension. Classic symptoms to screen for include:</p>
+            <ul>
+                <li>Loud, irregular snoring</li>
+                <li>Disruptive daytime sleepiness</li>
+                <li>Morning headaches</li>
+                <li>Witnessed apneas during sleep</li>
+            </ul>
+            <p>Left untreated, OSA severely worsens baseline insulin resistance, accelerates weight gain, and complicates blood pressure control.</p>
+
+            <h2>Sleep and Emotional Eating</h2>
+            <p>Poor sleep profoundly affects the brain's neurological reward pathways, showing a direct correlation to increased cravings, impulsive food choices, and comfort eating. Sleep deprivation effectively reduces activity in the decision-making areas of the brain and impairs executive self-control mechanisms.</p>
+
+            <h2>Impact on Children & Teenagers</h2>
+            <p>Short sleep duration in pediatric cohorts is deeply associated with childhood obesity, poor school performance, and increased structural intake of sugary foods. Screen addiction and late-night gaming further compound poor pediatric metabolic health.</p>
+
+            <h2>Sleep Hygiene for Metabolic Health</h2>
+            <p>Advise patients to implement the following healthy sleep habits:</p>
+            <ul>
+                <li>Maintain fixed sleep and wake-up times daily.</li>
+                <li>Avoid electronic screens at least 1 hour before bed.</li>
+                <li>Reduce or eliminate caffeine intake after the evening.</li>
+                <li>Keep the bedroom dark, quiet, and cool.</li>
+                <li>Avoid eating heavy meals late at night.</li>
+                <li>Exercise regularly and seek morning sunlight exposure.</li>
+            </ul>
+
+            <h2>Medical Evaluation & Management</h2>
+            <h3>Conditions That Affect Sleep</h3>
+            <p>Clinicians should systematically screen for underlying etiologies including: depression, anxiety, obstructive sleep apnea, restless legs syndrome, shift-work disorder, and excess or hidden caffeine use.</p>
+
+            <h3>Medications Affecting Sleep & Weight</h3>
+            <p>Be mindful of drugs that worsen both sleep profiles and metabolic markers, such as steroids, certain classes of antidepressants, sedatives, and antipsychotics. Conversely, optimized diabetes medications can improve weight control when concurrent lifestyle and sleep interventions are introduced.</p>
+
+            <h2>Practical Advice for Patients: The "Sleep Prescription"</h2>
+            <ul>
+                <li>Aim for 7–8 hours of uninterrupted sleep.</li>
+                <li>Eat dinner early in the evening.</li>
+                <li>Leave the phone away from the bed.</li>
+                <li>Wake up at the same time every single day.</li>
+                <li>Treat heavy snoring seriously as a medical concern.</li>
+                <li>Prioritize daytime exercise and proactive stress management.</li>
+            </ul>
+
+            <div class="pearls-box">
+                <h2>Key Clinical Pearls</h2>
+                <ul>
+                    <li>Poor sleep itself is an independent metabolic disease risk factor.</li>
+                    <li>Sleep deprivation increases diabetes risk even in non-obese individuals.</li>
+                    <li>Treating sleep directly improves therapeutic weight loss outcomes.</li>
+                    <li>Obstructive sleep apnea remains heavily underdiagnosed in primary care.</li>
+                    <li>Sleep counseling must be an essential, non-negotiable part of diabetes management.</li>
+                </ul>
+            </div>
+
+            <h2>Conclusion</h2>
+            <p>Sleep is not a luxury — it is a metabolic necessity. Improving overall sleep can lower blood sugar levels, reduce persistent cravings, actively support weight loss, improve baseline mood/energy, and substantially mitigate long-term cardiovascular and diabetic risk. Lifestyle medicine frameworks must equitably encompass nutrition, structured exercise, stress management, <strong>and sleep optimization</strong>.</p>
+        </main>
+
+        <div class="sidebar">
+            <div class="profile-card">
+                <img src="https://i.ibb.co/1tQ5DG7W/1776180140383.png" alt="Dr. Hamid Fazal" class="profile-img">
+                <h3>Dr. Hamid Fazal</h3>
+                <div class="title">MBBS, MD (USA), PGD (Nutrition)</div>
+                <p class="bio">Dr. Hamid Fazal is a physician working at the intersection of chronic disease and mental health. He has experience in ICU medicine, CKD and dialysis care, and served for four years as OPD In-charge managing patients with chronic kidney disease, diabetes, and hypertension. He is also involved in psychiatry community outreach services, including care for patients with neurodevelopmental and neurocognitive disorders such as epilepsy, cerebral palsy, intellectual disability, and behavioral conditions. His clinical and academic interests include neuropsychiatry, cognitive aging, dementia, nutrition in chronic disease, and psychiatric manifestations of chronic medical illnesses. He is passionate about leveraging AI-assisted tools and evidence-based approaches to develop accessible medical education resources for clinicians, students, and healthcare professionals worldwide, while working toward expanding community support services for special-needs children.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dr. Hamid Fazal. Provided as an open medical education resource.</p>
+    </footer>
+
+</body>
+</html>
+
